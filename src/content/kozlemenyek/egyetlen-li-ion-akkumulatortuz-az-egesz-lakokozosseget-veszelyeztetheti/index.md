@@ -15,7 +15,7 @@ draft: false
 
 **A mobiltelefonok, elektromos rollerek, kerékpárok és akkumulátoros háztartási eszközök mindennapjaink részévé váltak. Biztonságos használatukhoz azonban elengedhetetlen a velük járó tűzkockázatok ismerete. A Magyar Tűzvédelmi Egyeztető Fórum és a Neumann János Egyetem Biztonságtudatosság Tudásközpontja közös lakossági tájékoztatóval segíti a tűzesetek megelőzését, a veszélyhelyzetek felismerését és a megfelelő cselekvést.**
 
-**LAKOSSÁGI TÁJÉKOZTATÓ / 2026. DECEMBER**
+**LAKOSSÁGI TÁJÉKOZTATÓ / 2026. DECEMBER / 1.1. VÁLTOZAT**
 
 **Lítiumion-akkumulátorok (Li-ion)\
 biztonságos használata**
@@ -28,22 +28,22 @@ Telefon, laptop, powerbank, akkumulátoros szerszám, elektromos roller vagy ker
 
 - **Csak ébren, felügyelettel töltsünk!**
 - **Menekülési útvonalon ne tároljunk, ne töltsünk!**
-- **Füstöl vagy ég? 112!**
+- **Sziszeg, gyorsan hevül, füstöl vagy ég? 112!**
 
-### Miről olvashatunk?
+### Miről olvashatunk? – Oldalszámok
 
-- [02 Miért veszélyes az akkumulátortűz?](#miért-veszélyes-az-akkumulátortűz)
-- [03 Biztonságos vásárlás](#a-biztonság-már-a-vásárlásnál-kezdődik)
-- [04 Biztonságos töltés](#hogyan-töltsünk-biztonságosan)
-- [05 Használat és tárolás](#akkumulátorok-a-mindennapokban)
-- [06 Roller, kerékpár és társasház](#roller-e-kerékpár-és-a-közös-terek)
-- [07 Ismerjük fel a veszélyt!](#ismerjük-fel-időben-a-veszélyt)
-- [08 Sérülések és hulladékkezelés](#mit-tegyünk-a-sérült-akkumulátorral)
-- [09 Vízhűtés: mikor és hogyan?](#oltható-e-vízzel-az-akkumulátor)
-- [10 Korai észlelés és felkészülés](#a-korai-észlelés-életet-menthet)
-- [11 Ha baj van: 112](#ha-füstöl-vagy-ég-az-akkumulátor)
-- [12 Otthoni ellenőrzőlista](#otthoni-ellenőrzőlista)
-- [13 Szakmai források](#szakmai-források-és-jogszabályi-háttér)
+- [2. old. – Miért veszélyes az akkumulátortűz?](#miért-veszélyes-az-akkumulátortűz)
+- [3. old. – Biztonságos vásárlás](#a-biztonság-már-a-vásárlásnál-kezdődik)
+- [4. old. – Biztonságos töltés](#hogyan-töltsünk-biztonságosan)
+- [5. old. – Használat és tárolás](#akkumulátorok-a-mindennapokban)
+- [6. old. – Roller, kerékpár és társasház](#roller-e-kerékpár-és-a-közös-terek)
+- [7. old. – Ismerjük fel a veszélyt!](#ismerjük-fel-időben-a-veszélyt)
+- [8. old. – Sérülések és hulladékkezelés](#mit-tegyünk-a-sérült-akkumulátorral)
+- [9. old. – Vízhűtés: mikor és hogyan?](#vízhűtés--mikor-jöhet-szóba)
+- [10. old. – Korai észlelés és felkészülés](#a-korai-észlelés-életet-menthet)
+- [11. old. – Ha baj van: 112](#ha-füstöl-vagy-ég-az-akkumulátor)
+- [12. old. – Otthoni ellenőrzőlista](#otthoni-ellenőrzőlista)
+- [13. old. – Szakmai források](#szakmai-források-és-jogszabályi-háttér)
 
 **01 / A VESZÉLY MEGÉRTÉSE**
 
@@ -276,7 +276,7 @@ Forrás: \[1\], \[4\], \[5\], \[6\], \[14\], \[19\]. A BM OKF hulladékkezelési
 
 **08 / KORLÁTOZOTT BEAVATKOZÁS**
 
-## Oltható-e vízzel az akkumulátor?
+## Vízhűtés – mikor jöhet szóba?
 
 A kisebb eszközök hűtése bizonyos esetekben lehetséges. Az élet védelme mindig elsőbbséget élvez.
 
@@ -284,18 +284,18 @@ A kisebb eszközök hűtése bizonyos esetekben lehetséges. Az élet védelme m
 
 A víz hűtheti az akkumulátort, és mérsékelheti a tűz továbbterjedésének kockázatát. A belső hibát azonban nem szünteti meg; a lángok megszűnése után is lehetséges újragyulladás.
 
-![Kis, a hálózatról leválasztott készülék vízhűtése csak biztonságos körülmények között; gyorsan hevülő vagy füstölő eszköznél távolodjunk el és hívjuk a 112-t](./abra-23.png)
+![Csak a helyén, mozgatás nélkül: kis, leválasztott eszköz, víz csak a megadott biztonsági feltételekkel, ne érintsük meg és ne vigyük a vízhez. Közvetlen veszély – 112: gyors felhevülés, rendellenes hang, füst, láng; ne közelítsük meg, menjünk biztonságos helyre](./abra-31.png)
 
 **Kisebb eszköz (pl. telefon)**
 
-Ha szokatlanul meleg, de nem hevül gyorsan, nem füstöl, nem sziszeg, nem pattog és nem ég, a hálózatról leválasztva bőséges vízzel vagy vízzel teli edényben hűthető, kizárólag veszélytelen körülmények között.
+Ha a kis készülék csak szokatlanul meleg, nem hevül gyorsan és más veszélyjel nincs, a hálózatról már leválasztott eszköz bőséges vízzel hűthető, kizárólag érintés és áthelyezés nélkül, veszélytelen körülmények között.
 
 **Közvetlen veszély vagy nagyobb akku**
 
-Füstölő, égő, gázokat kibocsátó vagy gyorsan felhevülő eszközt ne mozgassunk és ne közelítsünk meg vízhűtés céljából. Rollert, e-kerékpárt tűz vagy füstölés esetén ne próbáljunk oltani.
+Gyorsan hevülő, sziszegő, pattogó, gázokat kibocsátó, füstölő vagy égő eszközt ne közelítsünk meg és ne mozgassunk! Rollert, e-kerékpárt tűz vagy füstölés esetén ne próbáljunk oltani.
 
-- Csak akkor hűtsük vízzel, ha nem kell forró vagy sérült akkumulátort megfognunk, nem kerülünk veszélyes gázok közelébe, és a kijutás végig biztosított. Feszültség alatt álló berendezésre vagy annak közelébe ne juttassunk vizet.
-- A fürdőkád vagy zuhany csak a már ott lévő, a fenti feltételeknek megfelelő kis eszköz hűtésére jöhet szóba. Ne vigyünk füstölő eszközt a fürdőszobába, ne vesztegessünk időt edény keresésére.
+- Csak akkor hűtsük vízzel, ha ez az eszköz megérintése vagy áthelyezése nélkül, veszélytelenül megtehető, és a kijutás végig biztosított. Feszültség alatt álló berendezésre vagy annak közelébe ne juttassunk vizet. Ha közvetlen veszély jele jelentkezik, azonnal távolodjunk el!
+- A fürdőkád vagy zuhany csak a már ott lévő, a fenti feltételeknek megfelelő kis eszköz hűtésére jöhet szóba. A hibás eszközt ne vigyük a vízhez! Ne vesztegessünk időt edény keresésére.
 - A tűzoltó készülék a környezetben égő tárgyak tüzét mérsékelheti, de nem feltétlenül hűti eléggé az akkumulátort. Az oltás ne késleltesse a tűzjelzést vagy a kijutást.
 - A lehűtött, hibás eszközt ne használjuk és ne töltsük újra. Kérjünk szakszerű segítséget a biztonságos kezeléshez. Ha füstölés vagy tűz történt, a 112-t akkor is hívjuk, ha a láng vagy füst már megszűnt.
 
@@ -303,7 +303,7 @@ Füstölő, égő, gázokat kibocsátó vagy gyorsan felhevülő eszközt ne moz
 
 ### Mikor ne próbálkozzunk?
 
-Ha bármelyik biztonsági feltétel hiányzik – például a készülék a hálózatra csatlakozik, gyorsan hevül, füstöl, gázokat bocsát ki, a közelében más feszültség alatt álló berendezés van, vagy a kijutás nem biztosított –, ne kezdjünk vízhűtésbe. Közvetlen veszélyben menjünk biztonságos helyre, és hívjuk a 112-t.
+Ha a készülék a hálózatra csatlakozik, gyorsan hevül, sziszeg, pattog, gázokat bocsát ki, füstöl vagy ég, illetve ha a kijutás nem biztosított, ne kezdjünk vízhűtésbe. Közvetlen veszélyben menjünk biztonságos helyre, és hívjuk a 112-t!
 
 Forrás: \[4\], \[15\], \[22\]. E kiadvány óvatosabb lakossági ajánlást ad: vízhűtés csak a közvetlen veszélyt még nem mutató kis készüléknél jöhet szóba. Nem vonatkozik fém-lítiumot tartalmazó primer elemekre.
 
@@ -438,7 +438,7 @@ A töltést megszakítjuk. A telefont nem tesszük párna alá, a rollert nem ha
 
 **A telefon kijelzője megemelkedett.**
 
-Nem nyomjuk vissza és nem töltjük tovább. Szerviztől kérünk segítséget; ha gyorsan hevül vagy füstöl, eltávolodunk és hívjuk a 112-t.
+Nem nyomjuk vissza és nem töltjük tovább. Szerviztől kérünk segítséget; ha gyorsan hevül, sziszeg, pattog vagy füstöl, eltávolodunk és hívjuk a 112-t.
 
 **3**
 
@@ -489,4 +489,6 @@ A kiadvány háztartási Li-ion eszközökre vonatkozik. Nem ad oltási vagy kez
 
 [mtef.hu](https://mtef.hu) • info@mtef.hu
 
-Az ábrák szemléltető jellegűek, nem mérethelyes műszaki rajzok. A címlapi fénykép mesterséges intelligenciával készült illusztráció. Az ábrák a korábbi MTEF kiadvány és az MTEF–NJE plakát elemeit, valamint új szemléltető grafikákat tartalmaznak.
+**A tájékoztató alkalmazási keretei.** A kiadvány általános lakossági tűzvédelmi ismeretterjesztést szolgál, és a 2026 decemberében rendelkezésre álló szakmai ismeretek, ajánlások és jogszabályok figyelembevételével készült. Nem helyettesíti a gyártói előírásokat, a hatályos jogszabályok betartását és az adott helyzetre vonatkozó egyedi szakmai értékelést. Veszélyhelyzetben az élet és a testi épség védelme elsődleges; kövessük a segélyhívó és a beavatkozó tűzoltók utasításait.
+
+Az ábrák szemléltető jellegűek, nem mérethelyes műszaki rajzok. A fényképek mesterséges intelligenciával készült illusztrációk.
