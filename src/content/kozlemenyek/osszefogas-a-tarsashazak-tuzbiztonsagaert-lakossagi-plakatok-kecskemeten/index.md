@@ -8,7 +8,7 @@ attachments:
     title: "Plakát, A2 (PDF)"
   - file: "/assets/documents/mtef-nje-li-ion-plakat-a3.pdf"
     title: "Plakát, A3 (PDF)"
-  - file: "/assets/documents/mtef-li-ion-lakossagi-utmutato-1-1.pdf"
+  - file: "/assets/documents/mtef-li-ion-akkumulatorok-lakossagi-tajekoztato-2026.pdf"
     title: "Részletes lakossági útmutató (PDF)"
 draft: false
 ---
@@ -49,7 +49,7 @@ A kezdeményezés az első nyomtatott példányok átadásával nem ér véget. 
 
 - [Plakát, A2 (PDF)](/assets/documents/mtef-nje-li-ion-plakat-a2.pdf)
 - [Plakát, A3 (PDF)](/assets/documents/mtef-nje-li-ion-plakat-a3.pdf)
-- [Részletes lakossági útmutató (PDF)](/assets/documents/mtef-li-ion-lakossagi-utmutato-1-1.pdf)
+- [Részletes lakossági útmutató (PDF)](/assets/documents/mtef-li-ion-akkumulatorok-lakossagi-tajekoztato-2026.pdf)
 
 [![Lakossági tűzvédelmi tájékoztató plakát: Lítiumion-akkumulátorok biztonságos használata, a Magyar Tűzvédelmi Egyeztető Fórum és a Neumann János Egyetem Biztonságtudatosság Tudásközpontja kiadásában](./plakat.png)](/assets/documents/mtef-nje-li-ion-plakat-a2.pdf)
 
