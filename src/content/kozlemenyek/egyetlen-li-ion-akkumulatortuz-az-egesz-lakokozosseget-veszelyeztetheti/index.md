@@ -10,6 +10,10 @@ coverAlt: "Felügyelettel töltött mobiltelefon és kerékpár-akkumulátor sza
 attachments:
   - file: "/assets/documents/mtef-li-ion-akkumulatorok-lakossagi-tajekoztato-2026.pdf"
     title: "PDF letöltése"
+  - file: "/assets/documents/mtef-nje-li-ion-plakat-a2.pdf"
+    title: "Plakát, A2 (PDF)"
+  - file: "/assets/documents/mtef-nje-li-ion-plakat-a3.pdf"
+    title: "Plakát, A3 (PDF)"
 draft: false
 ---
 
@@ -29,6 +33,8 @@ Telefon, laptop, powerbank, akkumulátoros szerszám, elektromos roller vagy ker
 - **Csak ébren, felügyelettel töltsünk!**
 - **Menekülési útvonalon ne tároljunk, ne töltsünk!**
 - **Sziszeg, gyorsan hevül, füstöl vagy ég? 112!**
+
+[![Lakossági tűzvédelmi tájékoztató plakát: Lítiumion-akkumulátorok biztonságos használata, a Magyar Tűzvédelmi Egyeztető Fórum és a Neumann János Egyetem Biztonságtudatosság Tudásközpontja kiadásában](./plakat.png)](/assets/documents/mtef-nje-li-ion-plakat-a2.pdf)
 
 ### Miről olvashatunk? – Oldalszámok
 
